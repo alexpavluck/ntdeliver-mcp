@@ -1,0 +1,23 @@
+{
+  "name": "ntdeliver-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for NTDeliver purchase order and milestone data",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "ntdeliver-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "node-fetch": "^3.3.2"
+  }
+}
